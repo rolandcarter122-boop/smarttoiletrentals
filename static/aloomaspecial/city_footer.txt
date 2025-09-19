@@ -1,0 +1,48 @@
+<br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">What are the power and water requirements for a Shower & Restroom Combo Trailer?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Our combo trailers in #State are versatile. For full functionality (including lights, climate control, and hot water), they require access to a standard electrical hookup (typically 30 or 50 amp) and a continuous water supply from a standard garden hose. If you're in a remote location, we can provide an onboard freshwater tank and a generator for a fully off-grid setup.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can I request a specific placement location for my portable toilet?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely. We will do our best to place the unit exactly where you want it. The location must be on a level, solid surface and remain accessible for our service trucks, which need to get within 25 feet to perform service. Please discuss any potential placement challenges, like hills or tight spaces, with us beforehand.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What happens if a unit is tipped over or vandalized during my rental?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Please contact us immediately if you discover a tipped or damaged unit. We offer an optional damage waiver that can cover you in case of accidents or vandalism. For emergencies, we have an on-call team that can dispatch a technician to clean, repair, or replace the unit as quickly as possible.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How is the VIP/Executive unit different from the Deluxe Flushable model?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Both units offer a flushable toilet. However, the VIP/Executive unit is a more premium experience, featuring more interior space, a vanity shelf with a mirror, a solar-powered light for 24/7 visibility, and often a more upscale interior finish, making it ideal for special guests.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Do you offer long-term rental contracts at a discounted rate?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes, we offer competitive pricing for long-term rentals, such as those for construction projects, agricultural seasons, or industrial facilities. The longer the rental commitment, the lower the monthly rate. Contact our sales team to discuss your long-term needs and get a custom quote.</p>
+                <div class="callalooma mx-auto"><a href="tel:888341-5226">Click Here To Call Us (888) 341-5226</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+    
+    
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
